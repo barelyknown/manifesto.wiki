@@ -1,6 +1,6 @@
 ## Benefits
 1. [Fast loading and rendering](https://developers.google.com/speed/pagespeed/insights/?url=https%3A%2F%2Fwww.barelyknown.com%2Fposts%2Fgit-branch-name-from-github-issue-name-and-number&tab=desktop)
-2. [Share-friendly](https://twitter.com/barelyknown/status/1108488498657415168) (previews look great in Twitter/Facebook,iMessage)
+2. [Share-friendly](https://twitter.com/barelyknown/status/1108488498657415168) (previews look great in Twitter, Facebook, iMessage, etc)
 3. [SEO friendly](https://www.google.com/search?&q=Add+trailing+slash+to+AWS+CloudFront+request)
 4. Cheap to host ($0.53 per month, all for Route 53)
 5. Learn FastBoot
