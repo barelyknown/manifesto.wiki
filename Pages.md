@@ -1,1 +1,1 @@
-foo
+[Notes On Deploying As Static Site](https://github.com/barelyknown/manifesto/wiki/Notes-On-Deploying-As-Static-Site)
