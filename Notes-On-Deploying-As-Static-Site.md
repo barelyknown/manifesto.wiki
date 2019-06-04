@@ -1,5 +1,5 @@
 ## Benefits
-1. Nearly instant loading
+1. Super fast loading
 
 ## Tips and Tricks
 - Make sure you understand the [FastBoot](https://ember-fastboot.com/docs/user-guide) user guide
