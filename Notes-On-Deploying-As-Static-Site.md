@@ -1,3 +1,6 @@
+## Benefits
+1. Nearly instant loading
+
 ## Tips and Tricks
 - Make sure you understand the [FastBoot](https://ember-fastboot.com/docs/user-guide) user guide
 - Use [prember](https://github.com/ef4/prember) to render a static version of the site
