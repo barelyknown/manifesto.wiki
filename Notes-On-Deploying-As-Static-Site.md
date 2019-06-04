@@ -1,5 +1,7 @@
 ## Benefits
 1. Super fast loading
+2. Share-friendly (previews look great in Twitter/Facebook,iMessage)
+3. SEO friendly
 
 ## Tips and Tricks
 - Make sure you understand the [FastBoot](https://ember-fastboot.com/docs/user-guide) user guide
