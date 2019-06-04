@@ -2,7 +2,7 @@
 1. Super fast loading
 2. Share-friendly (previews look great in Twitter/Facebook,iMessage)
 3. SEO friendly
-4. Free to host
+4. Free to host ($0.53 per month, all for Route 53)
 
 ## Tips and Tricks
 - Make sure you understand the [FastBoot](https://ember-fastboot.com/docs/user-guide) user guide
