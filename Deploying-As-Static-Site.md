@@ -4,6 +4,6 @@
   - [ember-cli-ifa](https://github.com/barelyknown/ember-cli-ifa) to dynamically reference fingerprinted assets
   - [post-loader service example](https://github.com/barelyknown/manifesto/blob/master/app/services/post-loader.js#L1) when data hasn't yet become a fingerprinted asset
 - [Wait to hydrate ember routes originally rendered via FastBoot](https://www.barelyknown.com/posts/pattern-for-hydrating-ember-routes-originally-rendered-via-fastboot)
-- [Configure ember-cli-deploy](https://github.com/barelyknown/manifesto/blob/master/config/deploy.js) to upload prember-generated index.html assets also
+- [Configure ember-cli-deploy](https://github.com/barelyknown/manifesto/blob/master/config/deploy.js) to upload prember-generated `*/index.html` assets also
   - two-step upload of "index" files (use `runOrder`)
 - [Add trailing slash to AWS CloudFront request](https://www.barelyknown.com/posts/add-trailing-slash-to-cloudfront-request)
