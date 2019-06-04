@@ -1,7 +1,7 @@
 ## Benefits
 1. Super fast loading
 2. Share-friendly (previews look great in Twitter/Facebook,iMessage)
-3. SEO friendly
+3. [SEO friendly](https://www.google.com/search?&q=Add+trailing+slash+to+AWS+CloudFront+request)
 4. Cheap to host ($0.53 per month, all for Route 53)
 
 ## Tips and Tricks
