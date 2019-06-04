@@ -1,4 +1,5 @@
 ## Tips and Tricks
+- Use [prember](https://github.com/ef4/prember) to render a static version of the site
 - Load data from the file system or assets
   - [ember-cli-ifa](https://github.com/barelyknown/ember-cli-ifa) to dynamically reference fingerprinted assets
   - [post-loader service example](https://github.com/barelyknown/manifesto/blob/master/app/services/post-loader.js#L1) when data hasn't yet become a fingerprinted asset
