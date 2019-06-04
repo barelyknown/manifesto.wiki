@@ -3,7 +3,7 @@
 2. [Share-friendly](https://twitter.com/barelyknown/status/1108488498657415168) (previews look great in Twitter, Facebook, iMessage, etc)
 3. [SEO friendly](https://www.google.com/search?&q=Add+trailing+slash+to+AWS+CloudFront+request)
 4. Cheap to host ($0.53 per month, all for Route 53)
-5. Learn FastBoot
+5. Learn FastBoot!
 
 ## Tips and Tricks
 - Make sure you understand the [FastBoot](https://ember-fastboot.com/docs/user-guide) user guide (it's straight forward to known _enough_)
