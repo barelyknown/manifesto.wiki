@@ -1,4 +1,5 @@
 ## Tips and Tricks
+- Make sure you understand the FastBoot(https://ember-fastboot.com/docs/user-guide) user guide
 - Use [prember](https://github.com/ef4/prember) to render a static version of the site
 - Load data from the file system or assets
   - [ember-cli-ifa](https://github.com/barelyknown/ember-cli-ifa) to dynamically reference fingerprinted assets
