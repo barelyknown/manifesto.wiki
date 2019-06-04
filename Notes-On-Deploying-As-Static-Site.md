@@ -6,7 +6,7 @@
 5. Learn FastBoot
 
 ## Tips and Tricks
-- Make sure you understand the [FastBoot](https://ember-fastboot.com/docs/user-guide) user guide
+- Make sure you understand the [FastBoot](https://ember-fastboot.com/docs/user-guide) user guide (it's straight forward to known _enough_)
 - Use [prember](https://github.com/ef4/prember) to render a static version of the site
   - [implement `buildUrls` function in `ember-cli-build.js`](https://github.com/barelyknown/manifesto/blob/master/ember-cli-build.js#L1)
 - Load data from the file system or assets
