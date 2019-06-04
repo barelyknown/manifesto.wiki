@@ -1,5 +1,5 @@
 ## Tips and Tricks
-- [Load data from the file system or assets (post-loader service example)](https://github.com/barelyknown/manifesto/blob/master/app/services/post-loader.js#L1)
+- Load data from the file system or assets ([post-loader service example](https://github.com/barelyknown/manifesto/blob/master/app/services/post-loader.js#L1), [ember-cli-ifa](https://github.com/barelyknown/ember-cli-ifa))
 - [Wait to hydrate ember routes originally rendered via FastBoot](https://www.barelyknown.com/posts/pattern-for-hydrating-ember-routes-originally-rendered-via-fastboot)
 - [Configure ember-cli-deploy](https://github.com/barelyknown/manifesto/blob/master/config/deploy.js)
   - two-step upload of "index" files (use `runOrder`)
